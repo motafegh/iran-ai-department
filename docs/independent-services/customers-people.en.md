@@ -1,6 +1,8 @@
 # Individuals and local businesses
 
-[All 24 groups](customer-catalogue.en.md) · [Buying formats](customer-catalogue.en.md#how-the-buyer-changes-the-offer) · [Tasks that repeat](customer-catalogue.en.md#where-one-capability-can-serve-several-markets)
+[All 30 groups](customer-catalogue.en.md) · [Buying formats](customer-catalogue.en.md#how-the-buyer-changes-the-offer) · [Tasks that repeat](customer-catalogue.en.md#where-one-capability-can-serve-several-markets)
+
+[Public requests and named examples](field-examples.en.md)
 
 **Goal 2 · 1.2 · Candidate services.** These profiles describe possible buyers and work to test. Each proposed measure needs a baseline. No performance is implied. Use authorized material and let qualified people approve sensitive decisions.
 
@@ -77,6 +79,15 @@
 
 **Measure to test** · Corrections per page
 
+#### Pilot for 01C
+
+**Illustrative situation.** A family has three moving quotes with different exclusions.
+
+- **Inputs** · Three redacted estimates and an inventory.
+- **Delivery and review** · A comparison with packing, stairs and transport separated. The person moving confirms missing charges.
+- **Commercial format to test** · One-off comparison.
+- **Exception and measurement** · A blank freight field must remain unknown. Count omitted charges found before booking.
+
 [Back to the catalogue](customer-catalogue.en.md)
 
 ## 02 Independent professionals
@@ -144,6 +155,15 @@
 | Check-ins are repetitive | Progress digest from client logs |
 
 **Measure to test** · Follow-up time
+
+#### Pilot for 02D
+
+**Illustrative situation.** A translator revises a bilingual catalog repeatedly.
+
+- **Inputs** · Approved glossary, original and revised catalog.
+- **Delivery and review** · A page-linked report of changed terms, quantities and units for the translator.
+- **Commercial format to test** · Per edition.
+- **Exception and measurement** · A decimal or unit changes while the sentence still reads fluently. Count verified discrepancies and false alarms.
 
 [Back to the catalogue](customer-catalogue.en.md)
 
@@ -213,6 +233,15 @@
 
 **Measure to test** · Missed deliverables
 
+#### Pilot for 03C
+
+**Illustrative situation.** An editor receives notes against two different cuts.
+
+- **Inputs** · Permitted video versions and timestamped feedback.
+- **Delivery and review** · A revision queue tied to the correct cut for the editor.
+- **Commercial format to test** · Per production.
+- **Exception and measurement** · A scene moved between cuts. Count instructions attached to the wrong timestamp.
+
 [Back to the catalogue](customer-catalogue.en.md)
 
 ## 04 Local shops and services
@@ -222,6 +251,8 @@
 **Opening question.** What work gets forgotten when the owner leaves the counter?
 
 ### 04A · Barbers and salons
+
+Related evidence · [Buyer request 7](field-examples.en.md#request-7)
 
 | Possible need | What we could sell |
 | --- | --- |
@@ -281,6 +312,15 @@
 
 **Measure to test** · Unresolved changes
 
+#### Pilot for 04A
+
+**Illustrative situation.** A salon owner loses changes during busy hours.
+
+- **Inputs** · A fictional day of requests, cancellations and staff availability.
+- **Delivery and review** · A proposed booking sheet for the receptionist to confirm.
+- **Commercial format to test** · Setup and optional weekly review.
+- **Exception and measurement** · Two people request the last slot. Count conflicts disclosed before confirmation.
+
 [Back to the catalogue](customer-catalogue.en.md)
 
 ## 05 Retail and online commerce
@@ -331,6 +371,8 @@
 
 ### 05E · Supermarket chains
 
+Related evidence · [Buyer request 8](field-examples.en.md#request-8)
+
 | Possible need | What we could sell |
 | --- | --- |
 | Local product names vary | Unified item dictionary |
@@ -348,6 +390,15 @@
 | Branch orders overlap | Duplicate requisition flags |
 
 **Measure to test** · Duplicate line items
+
+#### Pilot for 05E
+
+**Illustrative situation.** A retailer needs to reconcile weekly branch reports.
+
+- **Inputs** · Sales, returns and stock exports for two outlets.
+- **Delivery and review** · A checked branch summary and unresolved totals for the retail manager.
+- **Commercial format to test** · Dashboard setup and refresh.
+- **Exception and measurement** · A missing day resembles zero sales. Count unexplained differences from the ledger.
 
 [Back to the catalogue](customer-catalogue.en.md)
 
@@ -416,5 +467,14 @@
 | Reviews mention repeated failures | Maintenance priorities by property |
 
 **Measure to test** · Repeat complaints
+
+#### Pilot for 06A
+
+**Illustrative situation.** A guest changes dates after requesting an accessible room.
+
+- **Inputs** · Redacted booking history and approved room facts.
+- **Delivery and review** · A handover of outstanding guest requests for reception.
+- **Commercial format to test** · Managed shift report.
+- **Exception and measurement** · Changing the date must preserve the room request. Count unassigned requests after the handover.
 
 [Back to the catalogue](customer-catalogue.en.md)

@@ -22,7 +22,7 @@ Which description would the manager understand well enough to buy? Would the man
 
 ## Customer selection
 
-**Goal 2 · Substage 1.2 · Exploration in progress.** The [customer catalogue](customer-catalogue.en.md) maps 144 possible buyers to 432 need and service pairs across 24 groups. A manufacturer and a procurement team are examples within this wider set. No industry has been selected.
+**Goal 2 · Substage 1.2 · Exploration in progress.** The [customer catalogue](customer-catalogue.en.md) maps 180 customer profiles to 540 need and service pairs across 30 groups. Review the [public examples](field-examples.en.md) alongside the 30 illustrative pilots. A manufacturer and a procurement team are examples within this wider set. No industry has been selected.
 
 For the next discussion, compare a recurring task across different buyers. Who encounters the problem, who would pay, what would they buy and how could we demonstrate the result? Ask for the last costly exception, the current alternative, an authorized example and the person responsible for review. Keep a working shortlist separate from the complete catalogue.
 
@@ -81,5 +81,6 @@ Separate one-time implementation from recurring operation. Quote in toman with a
 | 13 Dec 2026 | Recommendation | Lead with one measurable implementation and offer ongoing management where customers want it | Check buyer understanding and appetite for ongoing responsibility |
 | 13 Dec 2026 | Working direction agreed · 1.1 | Present a measurable outcome first so buyers can assess a small engagement independently. Use External AI Department for an ongoing relationship. | Commercial lead to check buyer expectations and revisit the wording if it implies unlimited responsibility. |
 | 13 Dec 2026 | Exploration expanded · 1.2 | Cover individuals, organizations, internal teams and partners before narrowing the field. | Test candidate needs with potential buyers and document contrary evidence as well as interest. |
+| 13 Dec 2026 | Buyer examples added · 1.2 | Six more sectors, 15 additional public requests and eight named examples now inform the catalogue. Each group has one pilot scenario. | Confirm scope and delivery cost with an external buyer before pricing. |
 
 For each later entry, add the date, decision, rationale, supporting evidence, responsible role and reason to revisit it. Keep proposed work, completed demonstrations, paid engagements and renewals distinguishable. Use the [original opportunity roadmap](../../research/Iran_AI_Company_Opportunity_Map_and_Roadmap.md) for company-wide context.

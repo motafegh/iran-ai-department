@@ -6,7 +6,15 @@
 
 **Recommendation.** Keep a broad catalogue and test a small number of repeatable tasks across different buyers. We can sell one capability in several forms, from a checked spreadsheet for an owner-operated shop to a supported integration for a software company.
 
-The index covers **144 customer profiles in 24 groups**. Each profile has three possible needs paired with three specific deliverables and a suggested measure. These **432 pairings** are ideas to investigate. The same company may appear as several buying teams. The figures describe the catalogue, not the size of the market, confirmed demand or the number of products to build.
+The index covers **180 customer profiles in 30 groups**. Each profile has three possible needs paired with three specific deliverables and a suggested measure. These **540 pairings** are ideas to investigate. The same company may appear as several buying teams. The figures describe the catalogue, not the size of the market, confirmed demand or the number of products to build.
+
+## Start with a real example
+
+Explore [15 Iranian buyer requests and eight named examples](field-examples.en.md). The listings include requested budgets and time frames. The examples distinguish existing products, published reports and proposed services. See [two different ways to sell invoice processing](field-examples.en.md#start-with-the-difference) or [a catalog matching example for Chashni](field-examples.en.md#how-to-use-this-with-chashni).
+
+[Inspect sample handovers for three buyers](field-examples.en.md#three-sample-deliverables) to see the records, exceptions and review decisions a customer would receive.
+
+Each group below includes **one illustrative pilot** with inputs, a deliverable, a reviewer, a commercial format and an exception to test. Pilot outcomes are still unknown. The [six new groups](customers-specialist.en.md) start at 25. The original profile codes remain unchanged.
 
 ## Browse by buyer
 
@@ -46,6 +54,15 @@ The index covers **144 customer profiles in 24 groups**. Each profile has three 
 - [23 Software and delivery partners](customers-partners.en.md#23-software-and-delivery-partners) · Partner owner, product director or channel manager
 - [24 AI developers and data buyers](customers-partners.en.md#24-ai-developers-and-data-buyers) · AI founder, product lead, evaluation manager or data operations lead
 
+### [Specialist industries and digital services](customers-specialist.en.md)
+
+- [25 Visual retail and interior design](customers-specialist.en.md#25-visual-retail-and-interior-design) · Showroom owner, product director or interior designer
+- [26 Mapping and environmental services](customers-specialist.en.md#26-mapping-and-environmental-services) · Mapping firm, agricultural service provider or planning office
+- [27 Localization and language access](customers-specialist.en.md#27-localization-and-language-access) · Language producer, export manager or accessibility lead
+- [28 Telecom and subscription businesses](customers-specialist.en.md#28-telecom-and-subscription-businesses) · Subscriber operations manager, support lead or service owner
+- [29 Digital marketplaces and directories](customers-specialist.en.md#29-digital-marketplaces-and-directories) · Marketplace operator, product lead or category manager
+- [30 Assessment and learning products](customers-specialist.en.md#30-assessment-and-learning-products) · Exam publisher, course producer or training director
+
 ## How the buyer changes the offer
 
 | Buyer | What matters | Commercial format to test | Example |
@@ -78,4 +95,4 @@ For Iranian examples, include informal Persian product names, Persian and Arabic
 
 For every candidate, distinguish the person doing the work, the beneficiary, the budget owner and the reviewer. Ask whether a simpler change to existing software would be enough. Keep private records out of the repository. Use fictional or authorized examples. Protect individual data, confirm recording and reuse permissions, and keep clinical, professional, employment and financial decisions with authorized people.
 
-The [seven project announcements](market-evidence.en.md) are starting evidence for a few related tasks. They do not validate the rest of the catalogue. Record a buyer-confirmed problem separately from a funded trial or renewal. **Selecting the first segment remains open.**
+The [first seven announcements](market-evidence.en.md) and [15 additional requests](field-examples.en.md) provide examples for selected tasks. Buyer demand is still an open question for the wider catalogue. Record a buyer-confirmed problem separately from a funded trial or renewal. **Selecting the first segment remains open.**

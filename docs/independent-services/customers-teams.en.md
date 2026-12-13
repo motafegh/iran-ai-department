@@ -1,6 +1,8 @@
 # Company teams and regulated services
 
-[All 24 groups](customer-catalogue.en.md) · [Buying formats](customer-catalogue.en.md#how-the-buyer-changes-the-offer) · [Tasks that repeat](customer-catalogue.en.md#where-one-capability-can-serve-several-markets)
+[All 30 groups](customer-catalogue.en.md) · [Buying formats](customer-catalogue.en.md#how-the-buyer-changes-the-offer) · [Tasks that repeat](customer-catalogue.en.md#where-one-capability-can-serve-several-markets)
+
+[Public requests and named examples](field-examples.en.md)
 
 **Goal 2 · 1.2 · Candidate services.** These profiles describe possible buyers and work to test. Each proposed measure needs a baseline. No performance is implied. Use authorized material and let qualified people approve sensitive decisions.
 
@@ -18,6 +20,8 @@
 **Opening question.** Which customer promise is easiest to make and hardest to verify?
 
 ### 13A · Sales managers
+
+Related evidence · [Buyer request 14](field-examples.en.md#request-14)
 
 | Possible need | What we could sell |
 | --- | --- |
@@ -76,6 +80,15 @@
 | Feedback stays at branch level | Cross-branch issue briefing |
 
 **Measure to test** · Unresolved branch issues
+
+#### Pilot for 13A
+
+**Illustrative situation.** Chashni receives orders, objections and corrections in the same inbox.
+
+- **Inputs** · Fictional message threads and the sales ownership list.
+- **Delivery and review** · A daily inquiry list with original messages and assigned follow-ups for the sales lead.
+- **Commercial format to test** · Managed daily service.
+- **Exception and measurement** · A callback is undocumented. Check before contacting the customer twice. Count false overdue flags.
 
 [Back to the catalogue](customer-catalogue.en.md)
 
@@ -145,6 +158,15 @@
 
 **Measure to test** · Tasks completed unaided
 
+#### Pilot for 14A
+
+**Illustrative situation.** A holding compares subsidiary performance every month.
+
+- **Inputs** · Two synthetic reports with period and currency definitions.
+- **Delivery and review** · An executive brief and reconciliation questions for group finance.
+- **Commercial format to test** · Monthly reporting.
+- **Exception and measurement** · One subsidiary reports in rial and another in toman. Count unflagged unit and period conflicts.
+
 [Back to the catalogue](customer-catalogue.en.md)
 
 ## 15 Finance, legal and administration
@@ -154,6 +176,8 @@
 **Opening question.** Which record would an authorized reviewer need to verify the result?
 
 ### 15A · Accounts payable teams
+
+Related evidence · [Buyer request 10](field-examples.en.md#request-10)
 
 | Possible need | What we could sell |
 | --- | --- |
@@ -213,6 +237,15 @@
 
 **Measure to test** · Unclosed requests
 
+#### Pilot for 15A
+
+**Illustrative situation.** A controller has a backlog of invoices in multiple layouts.
+
+- **Inputs** · A redacted sample and the required spreadsheet template.
+- **Delivery and review** · A verified register with page references and held rows for accounting.
+- **Commercial format to test** · Fixed batch.
+- **Exception and measurement** · Two suppliers use the same invoice number. Measure false duplicate flags and correction time per accepted row.
+
 [Back to the catalogue](customer-catalogue.en.md)
 
 ## 16 Technology, data and digital operations
@@ -242,6 +275,8 @@
 **Measure to test** · Incomplete issue reports
 
 ### 16C · Data management teams
+
+Related evidence · [Buyer request 12](field-examples.en.md#request-12)
 
 | Possible need | What we could sell |
 | --- | --- |
@@ -280,6 +315,15 @@
 | Automation failures go unnoticed | Exception monitoring and recovery reports |
 
 **Measure to test** · Unresolved workflow failures
+
+#### Pilot for 16C
+
+**Illustrative situation.** A business combines records from two spreadsheets.
+
+- **Inputs** · Two sample files and manually checked record pairs.
+- **Delivery and review** · Exact matches, possible matches and unpaired rows for the data owner.
+- **Commercial format to test** · One-time cleanup.
+- **Exception and measurement** · Persian spelling variants can hide aliases, but similar names may be different branches. Count false links.
 
 [Back to the catalogue](customer-catalogue.en.md)
 
@@ -349,6 +393,15 @@
 
 **Measure to test** · Missing bid documents
 
+#### Pilot for 17A
+
+**Illustrative situation.** A clinic receives booking and professional questions together.
+
+- **Inputs** · Fictional messages, administrative policies and opening hours.
+- **Delivery and review** · Appointment requests and a separate handoff list for reception.
+- **Commercial format to test** · Administrative setup and review.
+- **Exception and measurement** · A clinical question must reach a qualified person. Count missed handoffs and incorrect administrative answers.
+
 [Back to the catalogue](customer-catalogue.en.md)
 
 ## 18 Banking and insurance operations
@@ -416,5 +469,14 @@
 | Reports use unexplained terms | Source-linked plain-language report |
 
 **Measure to test** · Open member requests
+
+#### Pilot for 18D
+
+**Illustrative situation.** Claim attachments arrive across several messages.
+
+- **Inputs** · Fabricated case identifiers and a document checklist.
+- **Delivery and review** · An indexed evidence packet for a claims administrator.
+- **Commercial format to test** · Per case file.
+- **Exception and measurement** · A document belongs to a different case. Count misfiled documents. Staff retain the claim decision.
 
 [Back to the catalogue](customer-catalogue.en.md)

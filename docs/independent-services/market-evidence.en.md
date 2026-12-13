@@ -4,6 +4,8 @@
 
 **Research snapshot · 13 December 2026** · Public requests show buyers describing work in their own terms. Supplier pages show alternatives a buyer might consider. We still need to learn who will pay us, how much delivery costs and which service a buyer would renew.
 
+The [second research pass](field-examples.en.md) adds 15 separate requests and eight named examples. Keep these two samples separate when comparing scopes.
+
 ## Seven advertised projects
 
 We reviewed public announcements from [Karlancer's project channel](https://t.me/s/karlancer_projects) and retained their corresponding marketplace links below. The dates use the Iranian Solar Hijri calendar. Budgets are in **millions of toman**. Durations are the customers' requested days. Each row represents one listing. Archived listings may later move or close.

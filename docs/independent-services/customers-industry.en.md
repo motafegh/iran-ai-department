@@ -1,6 +1,8 @@
 # Industry and supply chains
 
-[All 24 groups](customer-catalogue.en.md) · [Buying formats](customer-catalogue.en.md#how-the-buyer-changes-the-offer) · [Tasks that repeat](customer-catalogue.en.md#where-one-capability-can-serve-several-markets)
+[All 30 groups](customer-catalogue.en.md) · [Buying formats](customer-catalogue.en.md#how-the-buyer-changes-the-offer) · [Tasks that repeat](customer-catalogue.en.md#where-one-capability-can-serve-several-markets)
+
+[Public requests and named examples](field-examples.en.md)
 
 **Goal 2 · 1.2 · Candidate services.** These profiles describe possible buyers and work to test. Each proposed measure needs a baseline. No performance is implied. Use authorized material and let qualified people approve sensitive decisions.
 
@@ -77,6 +79,15 @@
 
 **Measure to test** · Unsold units
 
+#### Pilot for 07E
+
+**Illustrative situation.** Chashni gets voice orders for different sauce sizes.
+
+- **Inputs** · Approved sample messages, carton sizes and the current catalog.
+- **Delivery and review** · A checked order list and clarification drafts for sales.
+- **Commercial format to test** · Fee per reviewed batch.
+- **Exception and measurement** · The buyer corrects 20 cartons to 12 in a second message. Count wrong final quantities and staff minutes.
+
 [Back to the catalogue](customer-catalogue.en.md)
 
 ## 08 Manufacturing and packaging
@@ -117,6 +128,8 @@
 
 ### 08D · Furniture factories
 
+Related evidence · [Buyer request 15](field-examples.en.md#request-15)
+
 | Possible need | What we could sell |
 | --- | --- |
 | Customers specify options informally | Confirmed finish and dimension sheet |
@@ -144,6 +157,15 @@
 | Parts arrive without matching orders | Receiving exception report |
 
 **Measure to test** · Handover omissions
+
+#### Pilot for 08D
+
+**Illustrative situation.** A workshop approves changes after a work order is drafted.
+
+- **Inputs** · An order, approved finish list and two revisions.
+- **Delivery and review** · A current production sheet with visible changes for the planner.
+- **Commercial format to test** · One product-line setup.
+- **Exception and measurement** · A superseded finish must not return in the final sheet. Count outdated instructions.
 
 [Back to the catalogue](customer-catalogue.en.md)
 
@@ -213,6 +235,15 @@
 
 **Measure to test** · Disputed tickets
 
+#### Pilot for 09E
+
+**Illustrative situation.** A service contractor cannot match voice reports to job numbers.
+
+- **Inputs** · Consented notes and a sample work-order register.
+- **Delivery and review** · Draft service reports linked to work orders for the supervisor.
+- **Commercial format to test** · Per reporting cycle.
+- **Exception and measurement** · Two assets share a nickname. Count wrong links and unresolved reports.
+
 [Back to the catalogue](customer-catalogue.en.md)
 
 ## 10 Construction and property
@@ -232,6 +263,8 @@
 **Measure to test** · Unrecorded actions
 
 ### 10B · Estimating offices
+
+Related evidence · [Buyer request 9](field-examples.en.md#request-9)
 
 | Possible need | What we could sell |
 | --- | --- |
@@ -280,6 +313,15 @@
 | Renewal discussions start late | Lease milestone reminders |
 
 **Measure to test** · Missed review dates
+
+#### Pilot for 10B
+
+**Illustrative situation.** An estimator must explain differences between drawings.
+
+- **Inputs** · Two authorized drawing revisions and an approved quantity sheet.
+- **Delivery and review** · A change list with drawing references for the estimator.
+- **Commercial format to test** · Per revision.
+- **Exception and measurement** · A revised quantity replaces an earlier one. Count duplicate quantities and missing references.
 
 [Back to the catalogue](customer-catalogue.en.md)
 
@@ -349,6 +391,15 @@
 
 **Measure to test** · Missed requirements
 
+#### Pilot for 11E
+
+**Illustrative situation.** Chashni compares five bottle offers for 100,000 units.
+
+- **Inputs** · Five quotes, material specification and delivery terms.
+- **Delivery and review** · A comparison separating unit prices, freight and missing terms for the buyer.
+- **Commercial format to test** · Per sourcing event.
+- **Exception and measurement** · A cheaper bottle lacks a material specification. Count missing terms caught before price ranking.
+
 [Back to the catalogue](customer-catalogue.en.md)
 
 ## 12 Logistics and mobility
@@ -416,5 +467,14 @@
 | Parts delays trigger repeat calls | Verified job-status message queue |
 
 **Measure to test** · Status calls per job
+
+#### Pilot for 12B
+
+**Illustrative situation.** A warehouse receives the same order in two deliveries.
+
+- **Inputs** · Purchase order, two receipts and the delivery notes.
+- **Delivery and review** · A reconciled receiving sheet for the shift lead.
+- **Commercial format to test** · Per delivery batch.
+- **Exception and measurement** · One carton is listed in pieces. Count unresolved shortages after unit verification.
 
 [Back to the catalogue](customer-catalogue.en.md)

@@ -1,6 +1,8 @@
 # Institutions and delivery partners
 
-[All 24 groups](customer-catalogue.en.md) · [Buying formats](customer-catalogue.en.md#how-the-buyer-changes-the-offer) · [Tasks that repeat](customer-catalogue.en.md#where-one-capability-can-serve-several-markets)
+[All 30 groups](customer-catalogue.en.md) · [Buying formats](customer-catalogue.en.md#how-the-buyer-changes-the-offer) · [Tasks that repeat](customer-catalogue.en.md#where-one-capability-can-serve-several-markets)
+
+[Public requests and named examples](field-examples.en.md)
 
 **Goal 2 · 1.2 · Candidate services.** These profiles describe possible buyers and work to test. Each proposed measure needs a baseline. No performance is implied. Use authorized material and let qualified people approve sensitive decisions.
 
@@ -77,6 +79,15 @@
 
 **Measure to test** · Actions completed on time
 
+#### Pilot for 19A
+
+**Illustrative situation.** A law office must reconstruct the sequence of events.
+
+- **Inputs** · An authorized, anonymized document bundle.
+- **Delivery and review** · A chronology with exact page references for counsel.
+- **Commercial format to test** · Per matter.
+- **Exception and measurement** · A letter mentions one date but is signed later. Count date errors and unsupported events.
+
 [Back to the catalogue](customer-catalogue.en.md)
 
 ## 20 Education and research
@@ -144,6 +155,15 @@
 | Rare collections lack descriptions | Catalog drafts linked to originals |
 
 **Measure to test** · Catalog corrections
+
+#### Pilot for 20F
+
+**Illustrative situation.** An archive needs searchable Persian scans.
+
+- **Inputs** · Rights-cleared pages and an editor-checked reference sample.
+- **Delivery and review** · Searchable text and a low-confidence page list for the archivist.
+- **Commercial format to test** · Per corrected page.
+- **Exception and measurement** · A two-column page changes reading order. Count missing paragraphs and failed searches.
 
 [Back to the catalogue](customer-catalogue.en.md)
 
@@ -213,6 +233,15 @@
 
 **Measure to test** · Late reports
 
+#### Pilot for 21C
+
+**Illustrative situation.** Association members receive irrelevant tender alerts.
+
+- **Inputs** · Public notices and member-selected categories.
+- **Delivery and review** · A reviewed shortlist with source dates and amendments for the association editor.
+- **Commercial format to test** · Sponsored weekly digest.
+- **Exception and measurement** · An amendment changes a deadline. Count stale deadlines and member-rated irrelevant notices.
+
 [Back to the catalogue](customer-catalogue.en.md)
 
 ## 22 Culture, sport and membership
@@ -281,6 +310,15 @@
 
 **Measure to test** · Incomplete object records
 
+#### Pilot for 22C
+
+**Illustrative situation.** An organizer must prove that sponsor obligations were met.
+
+- **Inputs** · Sponsor terms, session agenda and approved event images.
+- **Delivery and review** · A delivery checklist with supporting files for the event director.
+- **Commercial format to test** · Per event.
+- **Exception and measurement** · A promised placement appears only in the plan. Count obligations lacking completion evidence.
+
 [Back to the catalogue](customer-catalogue.en.md)
 
 ## 23 Software and delivery partners
@@ -301,6 +339,8 @@
 
 ### 23B · Accounting software vendors
 
+Related evidence · [Buyer request 11](field-examples.en.md#request-11)
+
 | Possible need | What we could sell |
 | --- | --- |
 | Clients retype invoices | Persian document intake module |
@@ -320,6 +360,8 @@
 **Measure to test** · Unmatched records
 
 ### 23D · Web development agencies
+
+Related evidence · [Buyer request 13](field-examples.en.md#request-13)
 
 | Possible need | What we could sell |
 | --- | --- |
@@ -348,6 +390,15 @@
 | Reporting takes supervisor time | Branded service performance summaries |
 
 **Measure to test** · Review time per call
+
+#### Pilot for 23B
+
+**Illustrative situation.** A software partner needs reliable invoice imports.
+
+- **Inputs** · Sample supplier layouts, import schema and a held-back format.
+- **Delivery and review** · A tested import component, rejected-record report and handover for the product owner.
+- **Commercial format to test** · Integration and maintenance.
+- **Exception and measurement** · A new supplier moves totals to page two. Measure critical errors on the held-back layout.
 
 [Back to the catalogue](customer-catalogue.en.md)
 
@@ -416,5 +467,14 @@
 | Datasets lack usage records | Dataset source and permission inventory |
 
 **Measure to test** · Disputed labels
+
+#### Pilot for 24A
+
+**Illustrative situation.** A Persian model provider must compare releases.
+
+- **Inputs** · An approved test set covering colloquial speech, numbers and units.
+- **Delivery and review** · An independent error comparison and adjudicated disagreements for the evaluation lead.
+- **Commercial format to test** · Per release.
+- **Exception and measurement** · Two reviewers disagree over an ambiguous phrase. Record agreement before resolution and critical regressions.
 
 [Back to the catalogue](customer-catalogue.en.md)
