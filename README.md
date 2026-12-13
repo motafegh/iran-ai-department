@@ -1,6 +1,6 @@
 # Iran AI Department
 
-[Persian README](README.fa.md)
+[Persian README](README.fa.md) · [Project goals](docs/project-goals.en.md) · [Project instructions](AGENTS.md)
 
 A working repository for the holding’s AI department, focused on the Iranian market. It covers AI-assisted social media services and AI implementation for sales, support, and operations.
 
@@ -12,7 +12,7 @@ A working repository for the holding’s AI department, focused on the Iranian m
 | Build plan and progress | [Build plan](docs/social-content-system/build-plan.en.md) | [Build plan](docs/social-content-system/build-plan.fa.md) |
 | Mind map and publishing flow | [Diagrams](docs/social-content-system/diagrams.en.md) | [Diagrams](docs/social-content-system/diagrams.fa.md) |
 
-**Current checkpoint**  Start substages 1.1 and 1.2 in the build plan. Show that a saved brand profile survives a restart and supplies a research brief that can be reopened later.
+**Current implementation checkpoint**  Start substages 1.1 and 1.2 in the build plan. Show that a saved brand profile survives a restart and supplies a research brief that can be reopened later.
 
 ## Research
 
