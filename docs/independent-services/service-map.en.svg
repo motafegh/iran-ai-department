@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="1020" viewBox="0 0 1040 1020" role="img" aria-labelledby="title description">
+<title id="title">How a customer can buy independent AI services</title>
+<desc id="description">Start with a workflow or buy a stand-alone assessment. Test sales or procurement support and review quality, time and cost. Decide whether to hand over, manage or revise. Package software only after repeat demand.</desc>
+<defs>
+<marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L7 4L0 8Z" fill="#087568"/></marker>
+</defs>
+<rect width="1040" height="1020" rx="20" fill="#f3f5ef"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#122f40">
+<rect x="0" y="0" width="1040" height="153" rx="0" fill="#122f40"/>
+<text x="46" y="43" font-size="16" font-weight="700" fill="#8bdbca" text-anchor="start" letter-spacing="2">GOAL 2    /    INDEPENDENT AI SERVICES</text>
+<text x="46" y="93" font-size="42" font-weight="700" fill="#ffffff" text-anchor="start" letter-spacing="0">How a customer can start</text>
+<text x="46" y="129" font-size="22" font-weight="400" fill="#e0eae7" text-anchor="start" letter-spacing="0">One recurring problem, a measurable trial and a choice of who runs it.</text>
+<rect x="44" y="186" width="952" height="114" rx="14" fill="#dbece6"/>
+<text x="70" y="219" font-size="16" font-weight="700" fill="#087568" text-anchor="start" letter-spacing="2">01    /    ASSESS THE PROBLEM</text>
+<text x="70" y="254" font-size="28" font-weight="700" fill="#122f40" text-anchor="start" letter-spacing="0">What did the last delay or error cost?</text>
+<text x="70" y="282" font-size="21" font-weight="400" fill="#122f40" text-anchor="start" letter-spacing="0">Buy an assessment on its own, or bring a defined task directly to a trial.</text>
+<path d="M520 300 V325 H276 V349" fill="none" stroke="#087568" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M520 325 H764 V349" fill="none" stroke="#087568" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="44" y="354" width="464" height="169" rx="14" fill="#ffffff"/>
+<rect x="532" y="354" width="464" height="169" rx="14" fill="#ffffff"/>
+<text x="68" y="389" font-size="16" font-weight="700" fill="#087568" text-anchor="start" letter-spacing="2">02A    /    SALES</text>
+<text x="556" y="389" font-size="16" font-weight="700" fill="#087568" text-anchor="start" letter-spacing="2">02B    /    PURCHASING</text>
+<text x="68" y="429" font-size="27" font-weight="700" fill="#122f40" text-anchor="start" letter-spacing="0">Prepare a quotation</text>
+<text x="556" y="429" font-size="27" font-weight="700" fill="#122f40" text-anchor="start" letter-spacing="0">Compare supplier offers</text>
+<text x="68" y="465" font-size="21" font-weight="400" fill="#122f40" text-anchor="start" letter-spacing="0">Match items, flag missing details</text>
+<text x="68" y="494" font-size="21" font-weight="400" fill="#122f40" text-anchor="start" letter-spacing="0">and assign the next follow-up.</text>
+<text x="556" y="465" font-size="21" font-weight="400" fill="#122f40" text-anchor="start" letter-spacing="0">Check units, delivery and payment.</text>
+<text x="556" y="494" font-size="21" font-weight="400" fill="#122f40" text-anchor="start" letter-spacing="0">Show which terms need clarification.</text>
+<path d="M276 523 V549 H764 V523" fill="none" stroke="#087568" stroke-width="3"/>
+<path d="M520 549 V572" fill="none" stroke="#087568" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="44" y="578" width="952" height="110" rx="14" fill="#122f40"/>
+<text x="70" y="613" font-size="16" font-weight="700" fill="#8bdbca" text-anchor="start" letter-spacing="2">03    /    REVIEW WITH THE CUSTOMER</text>
+<text x="70" y="656" font-size="25" font-weight="700" fill="#ffffff" text-anchor="start" letter-spacing="0">Compare staff time, material errors and cost per accepted case.</text>
+<path d="M520 688 V713 H196 V741" fill="none" stroke="#087568" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M520 713 V741" fill="none" stroke="#087568" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M520 713 H844 V741" fill="none" stroke="#087568" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="44" y="747" width="304" height="139" rx="14" fill="#ffffff"/>
+<text x="66" y="789" font-size="25" font-weight="700" fill="#122f40" text-anchor="start" letter-spacing="0">Hand over</text>
+<text x="66" y="830" font-size="21" font-weight="400" fill="#122f40" text-anchor="start" letter-spacing="0">Train the customer</text>
+<text x="66" y="858" font-size="21" font-weight="400" fill="#122f40" text-anchor="start" letter-spacing="0">and transfer the work.</text>
+<rect x="368" y="747" width="304" height="139" rx="14" fill="#dbece6"/>
+<text x="390" y="789" font-size="25" font-weight="700" fill="#095e55" text-anchor="start" letter-spacing="0">Manage monthly</text>
+<text x="390" y="830" font-size="21" font-weight="400" fill="#122f40" text-anchor="start" letter-spacing="0">Agree on capacity,</text>
+<text x="390" y="858" font-size="21" font-weight="400" fill="#122f40" text-anchor="start" letter-spacing="0">support and reporting.</text>
+<rect x="692" y="747" width="304" height="139" rx="14" fill="#f9e6d5"/>
+<text x="714" y="789" font-size="25" font-weight="700" fill="#88451d" text-anchor="start" letter-spacing="0">Revise or stop</text>
+<text x="714" y="830" font-size="21" font-weight="400" fill="#122f40" text-anchor="start" letter-spacing="0">Fix costly exceptions</text>
+<text x="714" y="858" font-size="21" font-weight="400" fill="#122f40" text-anchor="start" letter-spacing="0">or end the trial.</text>
+<text x="46" y="941" font-size="16" font-weight="700" fill="#087568" text-anchor="start" letter-spacing="2">WHEN TO BUILD A PRODUCT</text>
+<text x="46" y="979" font-size="22" font-weight="400" fill="#122f40" text-anchor="start" letter-spacing="0">Consider software once several buyers pay for substantially the same process.</text>
+</g>
+</svg>

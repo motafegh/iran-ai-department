@@ -25,6 +25,12 @@ Follow the fictional Chashni case from a joke on Persian X to a Persian Instagra
 
 Department-wide references include the [tool catalogue](docs/tools/catalogue.en.md) and [evaluation protocol](docs/tools/evaluation.en.md). These are design notes and candidate tests. The build plan records verified implementation progress.
 
+## Goal 2 · Independent AI services
+
+[Start with the business model and visual map](docs/independent-services/overview.en.md). Explore the [twelve service families](docs/independent-services/portfolio.en.md), [Iranian market evidence](docs/independent-services/market-evidence.en.md), and [Chashni sales and purchasing walkthroughs](docs/independent-services/workflows.en.md).
+
+**Design checkpoint** · [Goal 2, substage 1.1](docs/independent-services/proposal-roadmap.en.md#positioning) is the next discussion. The proposed offers and research are a starting point for the holding's proposal. The social content build plan continues separately.
+
 ## Research
 
 - [Round 1 research brief](research/Iran_AI_Department_Research_Brief.md) covers the market scan, service shortlist, pilot design, and buyer interview questions.
