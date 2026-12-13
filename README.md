@@ -29,6 +29,8 @@ Department-wide references include the [tool catalogue](docs/tools/catalogue.en.
 
 ## Goal 2 · Independent AI services
 
+**[Open the holding presentation for review](docs/independent-services/holding-presentation.en.md)** · The eight-part meeting brief includes a [buyer catalogue](docs/independent-services/holding-presentation.en.md#buyer-catalogue), [market evidence](docs/independent-services/holding-presentation.en.md#market-evidence) and [sample deliverables](docs/independent-services/holding-presentation.en.md#sample-deliverables) in one English Markdown file.
+
 [Start with the business model and visual map](docs/independent-services/overview.en.md). Explore the [twelve service families](docs/independent-services/portfolio.en.md), [Iranian market evidence](docs/independent-services/market-evidence.en.md), and [Chashni sales and purchasing walkthroughs](docs/independent-services/workflows.en.md).
 
 **Design checkpoint** · The [working identity and customer promise](docs/independent-services/positioning.en.md) are recorded. [Explore 180 customer profiles and 540 need and service pairs](docs/independent-services/customer-catalogue.en.md) for [Goal 2, substage 1.2](docs/independent-services/proposal-roadmap.en.md#customer-selection). See [15 more buyer requests and eight named examples](docs/independent-services/field-examples.en.md). The first buyer remains open. The proposed offers and research are a starting point for the holding's proposal. The social content build plan continues separately.
