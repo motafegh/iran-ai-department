@@ -2,7 +2,7 @@
 
 **Goal 2 · Working baseline 0.1 · 13 December 2026**
 
-[Service portfolio](portfolio.en.md) · [Market evidence](market-evidence.en.md) · [Case studies and diagrams](workflows.en.md) · [Proposal roadmap](proposal-roadmap.en.md)
+[Customer catalogue](customer-catalogue.en.md) · [Service portfolio](portfolio.en.md) · [Market evidence](market-evidence.en.md) · [Case studies and diagrams](workflows.en.md) · [Proposal roadmap](proposal-roadmap.en.md)
 
 **Working direction.** Offer to become a customer's external AI department. Earn that responsibility by improving one recurring task first. Give the customer a working process, a trained owner and the choice to operate it themselves or pay us to keep it running. The tradeoff is that ongoing support consumes staff time even when new project work arrives. We need to measure it before promising a monthly service.
 
@@ -51,7 +51,9 @@ Start with implementation and optional managed service. Package software once se
 
 Include role-specific training where it improves adoption. Price new integrations, added volume and support outside agreed hours explicitly. The [portfolio](portfolio.en.md) explains why six families merit early investigation even though we are discussing only four packages.
 
-## Who to approach first
+## Potential starting segments
+
+The [full catalogue of buyers and needs](customer-catalogue.en.md) extends beyond these initial examples. Keep it open while testing individual segments.
 
 1. **Manufacturers and distributors.** Follow one incoming inquiry to an approved quote. Experience in food manufacturing, sales and purchasing helps us ask about pack sizes, trade terms and where deals stall.
 2. **Trading companies and commercial teams.** Compare supplier offers, qualification documents and tender requirements. Identify which differences actually change a purchasing decision.

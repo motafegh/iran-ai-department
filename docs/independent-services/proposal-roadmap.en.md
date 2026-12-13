@@ -2,7 +2,7 @@
 
 [Goal 2 overview](overview.en.md) · [Service portfolio](portfolio.en.md) · [Market evidence](market-evidence.en.md) · [Chashni walkthrough](workflows.en.md)
 
-**Checkpoint · 13 December 2026.** The initial discussion is documented in English. Goal 2 is in design. The working identity is recorded. Start the next discussion at **1.2, customer selection**. The first customer segment, commercial offer, implementation and budget are open. Continue one substage at a time. Translate the settled English documents into separate Persian files when the English set is complete.
+**Checkpoint · 13 December 2026.** The initial discussion is documented in English. Goal 2 is in design. The working identity is recorded. Continue **1.2, customer selection** with the broad [buyer catalogue](customer-catalogue.en.md). The first customer segment, commercial offer, implementation and budget are open. Continue one substage at a time. Translate the settled English documents into separate Persian files when the English set is complete.
 
 ## Positioning
 
@@ -22,14 +22,16 @@ Which description would the manager understand well enough to buy? Would the man
 
 ## Customer selection
 
-**Goal 2 · Substage 1.2 · Next discussion.** Compare one manufacturer or distributor with one trading or procurement team. Ask which buyer can show recurring work, a meaningful failure, usable examples, an accountable reviewer and authority to fund a trial. Keep the choice open to a stronger candidate from another segment. Select a primary buyer profile and a comparison group before defining a package.
+**Goal 2 · Substage 1.2 · Exploration in progress.** The [customer catalogue](customer-catalogue.en.md) maps 144 possible buyers to 432 need and service pairs across 24 groups. A manufacturer and a procurement team are examples within this wider set. No industry has been selected.
+
+For the next discussion, compare a recurring task across different buyers. Who encounters the problem, who would pay, what would they buy and how could we demonstrate the result? Ask for the last costly exception, the current alternative, an authorized example and the person responsible for review. Keep a working shortlist separate from the complete catalogue.
 
 ## Stage 1 decisions
 
 | Substage | Question | Output of the discussion | State |
 | --- | --- | --- | --- |
 | 1.1 Positioning | What does the customer believe we will take responsibility for? | One positioning statement and its limits | Working direction agreed, buyer validation open |
-| 1.2 Customer | Which buyer has a repeated problem, usable inputs and budget authority? | First buyer profile and a second segment for comparison | Next discussion |
+| 1.2 Customer | Which buyer has a repeated problem, usable inputs and budget authority? | Broad customer map, then profiles to compare | Catalogue drafted, selection open |
 | 1.3 First offer | Which task can we demonstrate and price separately? | One bounded service with exclusions and a measurable outcome | Open |
 | 1.4 Portfolio review | Which opportunities should we defer, bundle or pursue through partners? | Revised priorities and evidence needed to revisit them | Open |
 
@@ -78,5 +80,6 @@ Separate one-time implementation from recurring operation. Quote in toman with a
 | 13 Dec 2026 | Agreed starting point | Preserve the complete second-goal discussion for progressive development alongside the content workstream | Resolve 1.1 before treating the positioning as settled |
 | 13 Dec 2026 | Recommendation | Lead with one measurable implementation and offer ongoing management where customers want it | Check buyer understanding and appetite for ongoing responsibility |
 | 13 Dec 2026 | Working direction agreed · 1.1 | Present a measurable outcome first so buyers can assess a small engagement independently. Use External AI Department for an ongoing relationship. | Commercial lead to check buyer expectations and revisit the wording if it implies unlimited responsibility. |
+| 13 Dec 2026 | Exploration expanded · 1.2 | Cover individuals, organizations, internal teams and partners before narrowing the field. | Test candidate needs with potential buyers and document contrary evidence as well as interest. |
 
 For each later entry, add the date, decision, rationale, supporting evidence, responsible role and reason to revisit it. Keep proposed work, completed demonstrations, paid engagements and renewals distinguishable. Use the [original opportunity roadmap](../../research/Iran_AI_Company_Opportunity_Map_and_Roadmap.md) for company-wide context.
