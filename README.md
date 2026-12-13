@@ -23,6 +23,8 @@ Follow the fictional Chashni case from a joke on Persian X to a Persian Instagra
 3. [Localization across communities and platforms](docs/social-content-system/localization.en.md)
 4. [Creative strategy and six-slide storyboard](docs/social-content-system/creative-strategy.en.md)
 
+For the next design session, use the [CEO interview and approval flow](docs/social-content-system/creative-authority.en.md), [human feedback loop](docs/social-content-system/learning.en.md) and [proposal questions by substage](docs/social-content-system/questions.en.md).
+
 Department-wide references include the [tool catalogue](docs/tools/catalogue.en.md) and [evaluation protocol](docs/tools/evaluation.en.md). These are design notes and candidate tests. The build plan records verified implementation progress.
 
 ## Goal 2 · Independent AI services

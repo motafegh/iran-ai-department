@@ -68,3 +68,7 @@ A fast review changes queue order only. Approval still binds the exact media, co
 Keep stable identity and claims under explicit change control. Give campaigns, priorities and offers start and end dates. Record learned preferences as proposals with evidence and a decision owner. A successful joke does not grant permanent permission to use a sharper tone.
 
 **Manual acceptance example for the eventual app.** Save profile v1 allowing gentle humor. Reopen after restart. Create a brief, then disable humor in v2. The next brief should exclude the midnight joke while the earlier brief still shows v1. Remove all permitted sources and confirm the screen names the missing input. The first save and restart belong to 1.1. Retaining both briefs belongs to 1.2.
+
+## Workshop outcome · 13 December 2026
+
+Use the [CEO interview and creative authority guide](creative-authority.en.md) to agree priorities, score creative preferences and confirm delegation separately. Adopt hybrid review as the design default. Use [scoped feedback](learning.en.md) to distinguish a single edit from a lasting preference. [Question 1.1-A](questions.en.md) illustrates the proposal language. The fictional settings still require validation in a walkthrough.

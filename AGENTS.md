@@ -20,3 +20,8 @@
 - Use the build plan's initial scope unless the active task changes it. Build around a saved brand profile, sourced research, Persian post production, human review, and verified scheduling and publishing.
 - Preserve the exact approved content version and destination. Keep credentials outside model inputs and private business or client data out of public files. Use a designated account and approval for live social publishing. Label local rehearsals and live outcomes clearly.
 - Keep English and Persian project documents in separate files. When updating parallel versions, align stage numbers, status, decisions and diagrams. Use Mermaid for workflows that benefit from a diagram.
+
+## Social content design continuity
+
+- Extend the [questions and scenarios register](docs/social-content-system/questions.en.md) at each substage. Capture the stakeholder question, example, exception, decision owner, proposed response and evidence needed for the final proposal. Keep open questions distinct from agreements and demonstrated results.
+- Finish the English social content documents first. Translate the completed English set into separate Persian files afterward.
