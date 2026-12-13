@@ -2,13 +2,13 @@
 
 [Goal 2 overview](overview.en.md) · [Service portfolio](portfolio.en.md) · [Market evidence](market-evidence.en.md) · [Chashni walkthrough](workflows.en.md)
 
-**Checkpoint · 13 December 2026.** The initial discussion is documented in English. Goal 2 is in design. Start the next discussion at **1.1, positioning**. The first customer segment, commercial offer, implementation and budget are open. Continue one substage at a time. Translate the settled English documents into separate Persian files when the English set is complete.
+**Checkpoint · 13 December 2026.** The initial discussion is documented in English. Goal 2 is in design. The working identity is recorded. Start the next discussion at **1.2, customer selection**. The first customer segment, commercial offer, implementation and budget are open. Continue one substage at a time. Translate the settled English documents into separate Persian files when the English set is complete.
 
 ## Positioning
 
 **Goal 2 · Substage 1.1**
 
-**Recommendation to discuss.** Use “external AI department” for the long-term relationship. Introduce ourselves to a first buyer with a specific promise they can assess, such as getting a complete inquiry to the right salesperson with missing information marked.
+**Working direction.** Use “external AI department” for the long-term relationship. Introduce ourselves to a first buyer with a specific promise they can assess, such as getting a complete inquiry to the right salesperson with missing information marked.
 
 Consider two ways to start a conversation with Chashni's sales manager.
 
@@ -18,14 +18,18 @@ Consider two ways to start a conversation with Chashni's sales manager.
 
 Which description would the manager understand well enough to buy? Would the manager want both responsibilities from the same supplier? Under each option, who owns incorrect quotes and what support would the customer expect? Test the language with buyers before treating a preference as market evidence.
 
-**Decision to record.** Choose the umbrella identity, the plain-language opening promise and the limits of our responsibility. Keep a reason and a condition that would make us revisit it. Then proceed to 1.2.
+**Recorded direction.** Use both descriptions for different buying decisions. The [positioning workshop](positioning.en.md) covers the four stakeholder perspectives, proposed responsibilities and evidence that would lead us to change the wording. Buyer response remains untested.
+
+## Customer selection
+
+**Goal 2 · Substage 1.2 · Next discussion.** Compare one manufacturer or distributor with one trading or procurement team. Ask which buyer can show recurring work, a meaningful failure, usable examples, an accountable reviewer and authority to fund a trial. Keep the choice open to a stronger candidate from another segment. Select a primary buyer profile and a comparison group before defining a package.
 
 ## Stage 1 decisions
 
 | Substage | Question | Output of the discussion | State |
 | --- | --- | --- | --- |
-| 1.1 Positioning | What does the customer believe we will take responsibility for? | One positioning statement and its limits | Next discussion |
-| 1.2 Customer | Which buyer has a repeated problem, usable inputs and budget authority? | First buyer profile and a second segment for comparison | Open |
+| 1.1 Positioning | What does the customer believe we will take responsibility for? | One positioning statement and its limits | Working direction agreed, buyer validation open |
+| 1.2 Customer | Which buyer has a repeated problem, usable inputs and budget authority? | First buyer profile and a second segment for comparison | Next discussion |
 | 1.3 First offer | Which task can we demonstrate and price separately? | One bounded service with exclusions and a measurable outcome | Open |
 | 1.4 Portfolio review | Which opportunities should we defer, bundle or pursue through partners? | Revised priorities and evidence needed to revisit them | Open |
 
@@ -49,7 +53,7 @@ The sequence guides development. An early request for funding a pilot can use th
 
 | Decision for the holding | Available today | What we still need |
 | --- | --- | --- |
-| Why establish an independent service? | [Commercial models and proposed positioning](overview.en.md) | Buyer language, first customer and evidence of an unmet need outside the holding |
+| Why establish an independent service? | [Commercial models and working identity](overview.en.md) | Buyer language, first customer and evidence of an unmet need outside the holding |
 | Which service should receive resources? | [Initial rankings](portfolio.en.md) and [public requests](market-evidence.en.md) | Comparable alternatives, real workload and an accountable sponsor |
 | Can we deliver reliably? | [Illustrative workflows](workflows.en.md) | Demonstration, failure examples, support plan and approved data boundaries |
 | What will it cost and earn? | Candidate fee structures | Delivery hours, staff rates, supplier quotes, capacity, price and sensitivity to rework |
@@ -73,5 +77,6 @@ Separate one-time implementation from recurring operation. Quote in toman with a
 | --- | --- | --- | --- |
 | 13 Dec 2026 | Agreed starting point | Preserve the complete second-goal discussion for progressive development alongside the content workstream | Resolve 1.1 before treating the positioning as settled |
 | 13 Dec 2026 | Recommendation | Lead with one measurable implementation and offer ongoing management where customers want it | Check buyer understanding and appetite for ongoing responsibility |
+| 13 Dec 2026 | Working direction agreed · 1.1 | Present a measurable outcome first so buyers can assess a small engagement independently. Use External AI Department for an ongoing relationship. | Commercial lead to check buyer expectations and revisit the wording if it implies unlimited responsibility. |
 
 For each later entry, add the date, decision, rationale, supporting evidence, responsible role and reason to revisit it. Keep proposed work, completed demonstrations, paid engagements and renewals distinguishable. Use the [original opportunity roadmap](../../research/Iran_AI_Company_Opportunity_Map_and_Roadmap.md) for company-wide context.

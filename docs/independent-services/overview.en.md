@@ -4,7 +4,7 @@
 
 [Service portfolio](portfolio.en.md) · [Market evidence](market-evidence.en.md) · [Case studies and diagrams](workflows.en.md) · [Proposal roadmap](proposal-roadmap.en.md)
 
-**Recommendation.** Offer to become a customer's external AI department. Earn that responsibility by improving one recurring task first. Give the customer a working process, a trained owner and the choice to operate it themselves or pay us to keep it running. The tradeoff is that ongoing support consumes staff time even when new project work arrives. We need to measure it before promising a monthly service.
+**Working direction.** Offer to become a customer's external AI department. Earn that responsibility by improving one recurring task first. Give the customer a working process, a trained owner and the choice to operate it themselves or pay us to keep it running. The tradeoff is that ongoing support consumes staff time even when new project work arrives. We need to measure it before promising a monthly service.
 
 The holding can introduce early users and give us a place to rehearse. Our test of independence is whether an unrelated buyer will pay for the same outcome, receive it at a sustainable delivery cost and choose to buy again.
 
@@ -12,7 +12,7 @@ The holding can introduce early users and give us a place to rehearse. Our test 
 
 ## What we have decided
 
-We have agreed to preserve this portfolio as the starting point for the second business line. The four offers, priorities, positioning and examples below are proposals to investigate. No client engagement, software purchase, launch budget, delivery time, price or performance claim follows from this baseline.
+We have agreed to preserve this portfolio as the starting point for the second business line. Our working identity is [External AI Department](positioning.en.md). We will introduce it through a single outcome the buyer can inspect. The four offers, priorities and example terms remain proposals to investigate. No client engagement, software purchase, launch budget, delivery time, price or performance claim follows from this baseline.
 
 The [social content system](../social-content-system/design.en.md) has its own [build plan](../social-content-system/build-plan.en.md). Its implementation priority and numbering stay intact. These discussions use **Goal 2** before the substage number. For example, a campaign may generate an inquiry. The sales service starts when a named salesperson accepts that inquiry through an authorized channel. A client can buy either service independently.
 
@@ -71,6 +71,6 @@ Individuals and industrial teams remain in the portfolio. A low-cost individual 
 | Partner delivery | An accounting, CRM, ERP, web, IT, consulting or call-center provider resells an integration | Who sells, invoices, supports, owns the account and receives each fee or revenue share |
 | Workflow repair and cost reduction | Review an abandoned automation, inconsistent Persian answers or excessive model bills, then retest a correction | Access permission, reproducible baseline, scope of fixes and acceptance tests |
 
-**First decision to revisit.** [Goal 2 · 1.1](proposal-roadmap.en.md#positioning) asks whether customers understand and trust the external department promise or would prefer to buy a named workflow first.
+**Next decision.** [Goal 2 · 1.2](proposal-roadmap.en.md#customer-selection) compares prospective buyers. The [positioning workshop](positioning.en.md) sets out the promise, who handles exceptions and when a handover makes more sense than a monthly service.
 
 [Project goals](../project-goals.en.md) · [Original opportunity map](../../research/Iran_AI_Company_Opportunity_Map_and_Roadmap.md) · [Repository home](../../README.md)

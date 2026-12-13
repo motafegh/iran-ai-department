@@ -31,7 +31,7 @@ Department-wide references include the [tool catalogue](docs/tools/catalogue.en.
 
 [Start with the business model and visual map](docs/independent-services/overview.en.md). Explore the [twelve service families](docs/independent-services/portfolio.en.md), [Iranian market evidence](docs/independent-services/market-evidence.en.md), and [Chashni sales and purchasing walkthroughs](docs/independent-services/workflows.en.md).
 
-**Design checkpoint** · [Goal 2, substage 1.1](docs/independent-services/proposal-roadmap.en.md#positioning) is the next discussion. The proposed offers and research are a starting point for the holding's proposal. The social content build plan continues separately.
+**Design checkpoint** · The [working identity and customer promise](docs/independent-services/positioning.en.md) are recorded. Next is [Goal 2, substage 1.2 · Customer selection](docs/independent-services/proposal-roadmap.en.md#customer-selection). The proposed offers and research are a starting point for the holding's proposal. The social content build plan continues separately.
 
 ## Research
 
