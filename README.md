@@ -14,6 +14,17 @@ A working repository for the holding’s AI department, focused on the Iranian m
 
 **Current implementation checkpoint**  Start substages 1.1 and 1.2 in the build plan. Show that a saved brand profile survives a restart and supplies a research brief that can be reopened later.
 
+## English design workshop · 13 December 2026
+
+Follow the fictional Chashni case from a joke on Persian X to a Persian Instagram carousel. The [visual walkthrough](docs/social-content-system/diagrams.en.md#planned-and-timely-work-share-one-review-process) shows when to act, adapt or pass.
+
+1. [Brand setup and creative permissions](docs/social-content-system/brand-profile.en.md)
+2. [Trend research and the opportunity card](docs/social-content-system/trend-research.en.md)
+3. [Localization across communities and platforms](docs/social-content-system/localization.en.md)
+4. [Creative strategy and six-slide storyboard](docs/social-content-system/creative-strategy.en.md)
+
+Department-wide references include the [tool catalogue](docs/tools/catalogue.en.md) and [evaluation protocol](docs/tools/evaluation.en.md). These are design notes and candidate tests. The build plan records verified implementation progress.
+
 ## Research
 
 - [Round 1 research brief](research/Iran_AI_Department_Research_Brief.md) covers the market scan, service shortlist, pilot design, and buyer interview questions.

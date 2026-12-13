@@ -141,3 +141,4 @@ At the end of each work session, record the stage, what was demonstrated, the ev
 | --- | --- | --- |
 | **12 December 2026** | Defined the staged build, first configuration and acceptance examples | Build Stage 1. Save a brand, run research, show sourced topics, and rerun after a profile change. |
 | **12 December 2026 · v0.2** | Expanded every stage into numbered, checkable substages | Start 1.1 and 1.2. Save a brand profile, generate a retained research brief, and verify both can reopen. |
+| **13 December 2026 · English design workshop** | [Substage 1.1 design](brand-profile.en.md) and [visual examples](diagrams.en.md) cover creative permissions, timely opportunities and localization. No software acceptance checks performed. | Confirm Chashni's creative limits and review coverage. The implementation checkpoint remains 1.1 and 1.2. |
