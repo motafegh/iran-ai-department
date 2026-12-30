@@ -4,6 +4,8 @@
 
 A working repository for the holding’s AI department, focused on the Iranian market. It covers AI-assisted social media services and AI implementation for sales, support, and operations.
 
+[Company launch roadmap](docs/master-roadmap.en.md) · Start at 0.1 to define the mandate and first measurable outcome.
+
 ## AI social content system
 
 | Document | English | Persian |
