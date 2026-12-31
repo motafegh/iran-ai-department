@@ -6,6 +6,17 @@
 
 [نقشه راه تأسیس و توسعه شرکت](docs/master-roadmap.fa.md) · نقطه شروع، مرحله ۰.۱ برای تعریف مأموریت و انتخاب اولین نتیجه قابل اندازه‌گیری است.
 
+## پرونده‌های پروژه‌ها
+
+[پیشنهاد مشترک برای مدیریت](docs/holding-meeting/project-understanding.fa.md) · [پرسش‌نامه مدیریت](docs/holding-meeting/questions-and-requirements.fa.md) · [دفتر تصمیم‌ها](docs/holding-meeting/decision-log.fa.md)
+
+- **P01 | پلتفرم روان‌شناسی برای ایرانیان خارج از کشور** — [شناخت پروژه](docs/psychology-platform/project-understanding.fa.md) · [پرسش‌ها و نیازمندی‌ها](docs/psychology-platform/questions-and-requirements.fa.md)
+- **P02 | هوشمندسازی داخلی مؤسسه** — [شناخت پروژه](docs/clinic-automation/project-understanding.fa.md) · [پرسش‌ها و نیازمندی‌ها](docs/clinic-automation/questions-and-requirements.fa.md)
+- **P03 | فروش و تولید قراردادی** — [شناخت پروژه](docs/commerce-platform/project-understanding.fa.md) · [پرسش‌ها و نیازمندی‌ها](docs/commerce-platform/questions-and-requirements.fa.md)
+- **P04 | تولید محتوای هوشمند** — [طراحی سامانه](docs/social-content-system/design.fa.md) · [برنامه ساخت](docs/social-content-system/build-plan.fa.md)
+
+برای هر یک از سه پروژه نخست، پنج پرسش آغازین را در جلسه اول مرور کنید. پرسش‌های بعدی بر اساس مسئول پاسخ‌گو دسته‌بندی شده‌اند.
+
 ## سامانهٔ محتوای هوش مصنوعی
 
 | سند | انگلیسی | فارسی |
