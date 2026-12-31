@@ -2,7 +2,7 @@
 
 [Persian edition](master-roadmap.fa.md) · [Project goals](project-goals.en.md) · [Repository home](../README.md)
 
-**Version 0.1 · 31 December 2026 · Working draft**
+**Version 0.2 · 31 December 2026 · Working draft**
 
 Start with one service that the two engineers can demonstrate and measure. The proposed first case follows a Persian speaker abroad from discovering the psychology centre to requesting a session with a specialist in Iran. The holding still needs to confirm the country, desired outcome, resources and scope.
 
@@ -25,6 +25,14 @@ Numbers below belong to company planning. A date, purchase, assignment or launch
 - [ ] Define success over one, three and five years and list activities to defer.
 
 **Completion evidence** is a reviewed one-page mandate with boundaries, one priority, a measure and an owner. Open items carry a decision owner and review date. Then proceed to 1.1. Collect the equipment inventory in parallel to answer the holding’s immediate request.
+
+## Scope for the first review
+
+Use the [team proposal](holding-meeting/project-understanding.fa.md) for management and the [decision log](holding-meeting/decision-log.fa.md) for follow-up. Both are in Persian. First establish whether cross-border service exists. If it is new, use interviews and simulated requests. Measure the existing centre separately.
+
+Test a Persian-only intake flow with direct specialist selection, an optional human handoff and a single calendar. Count completed bookings, abandonment, waiting time and booking errors separately. Clinical decisions stay with specialists.
+
+For commerce, simulate an order inside the platform without direct commercial contact between buyer and supplier. Confirm the contractual seller, responsibility for content and sales, referral attribution and refund rules. Test settlement with fictional amounts, including a duplicate payment notification. Keep contract manufacturing separate.
 
 ## Ten phases
 
@@ -66,7 +74,7 @@ Proposed order for review is social content, international clinic access, intern
 
 ### 6 · Demonstrate one workflow
 
-6.1 Prepare fictional inputs. 6.2 Demonstrate the selected outcome. 6.3 Test a failure and collect feedback. For the clinic, connect an approved sample post to a specialist profile, local time display, appointment request and reception queue. If the calendar is unavailable, the request stays pending. Treat an administrative assistant as optional.
+6.1 Prepare fictional inputs. 6.2 Demonstrate the selected outcome. 6.3 Test a failure and collect feedback. For the clinic, connect an approved sample post to a specialist profile, local time display, booking and simulated session access. Route unresolved requests to reception. If the calendar is unavailable, the request stays pending. Ensure concurrent requests cannot confirm the same slot twice.
 
 **Ready when** a reviewer can repeat the test and identify what still requires human confirmation. Exclude real payments, clinical records and public posting from this rehearsal.
 
@@ -104,3 +112,5 @@ Maintain the mandate, roles, procurement list, budget, architecture, AI tools, s
 **Update format** — Date · substage · status · evidence or decision · owner · unresolved risk · next action.
 
 **31 December 2026 · v0.1** — Initial roadmap recorded. Company planning is at 0.1. The next discussion should confirm the mandate and first measurable outcome.
+
+**31 December 2026 · v0.2** — Integrated the team proposal and revised tests. Stage 0.1 remains open.
